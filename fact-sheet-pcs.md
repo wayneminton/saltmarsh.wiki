@@ -1,5 +1,3 @@
-## Fact Sheet, PCs
-
 ### Dominic, Wizard
 * Apprentice of the Wizard Keldek
 * Thinks Keldek is a "good guy"
