@@ -13,3 +13,4 @@ The campaign bible records the facts of the campaign. If it's just plans for an 
   * [[Known Rumors and Clues|fact sheet rumors and clues]]
   * [[Locations|fact sheet locations]]
   * [[Items and Treasure|fact sheet items and treasure]]
+* [[Support Material]]
