@@ -1,4 +1,4 @@
-# Session Recap, 07/31/22
+## Session Recap, 07/31/22
 ### Day 1, Saltmarsh, Outside the Rusty Scupper Tavern
 **Weather**: Dark!  Also, cold and wet.  Wind has died down from the day but a light drizzle persists.
 
