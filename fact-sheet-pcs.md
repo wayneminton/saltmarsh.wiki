@@ -17,11 +17,13 @@
 
 ## Quinn Zephyr, Rogue
 * Arrived in Saltmarsh with Rebel (let's say 3 weeks ago)
-* Came from the Isle of the Sea Princes
+* Came from the Isle of the Sea Princes and served aboard pirate ships until a run in with the captain, "rescued" by Rebel
 * Been working as crew member on fishing boats since arrival
 * "I really wish I had learned to __read__"
 
 ## Rebel Evanson, Bard and Folk Hero
-* Met up with Quinn after Rebel's home village burned down
+* Home village burned down in mysterious magical fire.  Carries a small weightless brick she found in the rubble
+* Snuck aboard a Sea Princes's raiding ship and freed a number of captured fishers (along with Quinn.)  Anders Solmor, a town council member, has been a friend since
+* Folk hero among the local fishers
 * Really hates __pirates__
 * "My greatest fear is __snakes__"
