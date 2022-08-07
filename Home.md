@@ -8,8 +8,8 @@ The campaign bible records the facts of the campaign. If it's just plans for an 
 
 * [[Session Recaps]]
 * Fact Sheets
-  * PCs
-  * NPCs
+  * [[PCs|fact sheet pcs]]
+  * [[NPCs|fact sheet npcs]]
   * Known Rumors and Clues
-  * Locations
-  * Items and Treasure
+  * [[Locations|fact sheet locations]]
+  * [[Items and Treasure|fact sheet items and treasure]]
