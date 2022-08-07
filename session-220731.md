@@ -43,9 +43,11 @@
 * Fr. Gogori botches a charm person and Shivers becomes angry
 * Rebel calms Shivers who agrees to contact the party later; says he might need their help with what's in the map case.
 
-XP Results
+### XP Results
 ```
 200 2x Evil Sea Humanoids
 100 4 Giant Crabs
  50 1 Rabid Octopus
+===
+350 Total
 ```
