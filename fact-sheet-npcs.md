@@ -12,3 +12,10 @@
 ## Keldek, wizard
 * Wizard, Saltmarsh
 * Pet Giant Spiders in Keldek's basement
+
+## Anders Solmar, Noble
+* Saltmarsh Councilman
+* Claims to hate Pirates (Sea Princes) and seems to like Rebel Evanson
+
+## Robbie McGill, Thirsty Gossip
+* Claims to have explored the Haunted Mansion in his youth
