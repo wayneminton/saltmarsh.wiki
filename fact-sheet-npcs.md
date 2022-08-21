@@ -19,3 +19,7 @@
 
 ## Robbie McGill, Thirsty Gossip
 * Claims to have explored the Haunted Mansion in his youth
+
+## Xendros, Tiefling Ship Captain
+* Smuggler or some other gray-market type enterprise
+* Acquaintance of Keldek
