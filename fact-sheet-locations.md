@@ -19,3 +19,10 @@
   * Giant Crabs infest the rocks surrounding the wreck
   * Rabid Octopi seem to lair inside the wreck
   * Possible site for mystery evil sea humanoids
+
+## Haunted Mansion
+* Block wall surrounding house
+* 2 Stories?
+* Front and back doors, dirty windows on both floors
+* Garden in back; may contain **Giant Weasel**
+* Lights seen at night and noises reported by passers-by
