@@ -23,3 +23,4 @@
 ## Xendros, Tiefling Ship Captain
 * Smuggler or some other gray-market type enterprise
 * Acquaintance of Keldek
+* Buys interesting magic/artifacts
