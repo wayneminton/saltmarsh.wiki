@@ -30,8 +30,9 @@
 
 ### XP Results
 ```
- 4x Giant Centipedes
-
+200 4x Giant Centipedes
+100 2x Spider Swarm (partial)
+200 exploration, etc
 ===
- Total
+500 Total
 ```
