@@ -1,5 +1,5 @@
-# Session Recap, 07/17/2022
-## Day -1
+## Session Recap, 07/17/2022
+### Day -1
 **Weather:** Mild, overcast
 * Dominic, Quinn, and <half orc barbarian> all arrive at the Hoolwatch Tower on the outskirts of town, looking for work
 * **Ellaner Fireborn**, captain of the town guard, tells them that there is a reward for finding a local farmer's pig that was stolen by bandits on the way to market
@@ -10,11 +10,13 @@
 * Dominic sleeps the bandits, <half orc> and Quinn knock out Tam.  They tie him in a tree and take the pig back to town.  Took 10 sp from their pockets.
 * They receive 5 gp for the return of the pig from Ellaner
 
-## Loot
+### Loot
 * 5 gps, 10 sp split between the three 
 
-## XP Results
+### XP Results
+```
 * 100 4x Bandits
 * 50 Tam Hiding defeated
 ===
 150 Total
+```
