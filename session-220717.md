@@ -15,8 +15,8 @@
 
 ### XP Results
 ```
-* 100 4x Bandits
-* 50 Tam Hiding defeated
+100 4x Bandits
+50 Tam Hiding defeated
 ===
 150 Total
 ```
