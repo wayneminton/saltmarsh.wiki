@@ -26,3 +26,4 @@
 * Front and back doors, dirty windows on both floors
 * Garden in back; may contain **Giant Weasel**
 * Lights seen at night and noises reported by passers-by
+* **Ned Shakeshift** found bound and gagged on second floor
