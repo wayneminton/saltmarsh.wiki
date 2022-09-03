@@ -24,3 +24,15 @@
 * Smuggler or some other gray-market type enterprise
 * Acquaintance of Keldek
 * Buys interesting magic/artifacts
+
+## Ned Shakeshift, Thief
+* Lying thief found bound and gagged in haunted mansion near Saltmarsh
+* Claims to work for Gellan Primewater
+
+## Gellan Primewater, Councilman
+* town councilman, Saltmarsh
+* Gellan is the oldest and richest council members
+
+## Elendir, Captain of the Watch
+* Captain of the Watch in Saltmarsh
+* Hired party to recover the stolen pig in Session 1
