@@ -25,13 +25,10 @@
 * The party hands Ned over to **Elendir**, Capt. of the Watch.  They tell Elendir what they know about Ned.
 
 ### Loot
-* Glass globe from Web Room
+* Feng took moldy robe from wardrobe
 
 ### XP Results
 ```
-200 4x Giant Centipedes
-100 2x Spider Swarm (partial)
-200 exploration, etc
 ===
-500 Total
+Total
 ```
