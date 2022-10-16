@@ -1,4 +1,10 @@
 ## Session Recap, 08/28/22
+### Characters
+* Fr Gregory
+* Feng
+* Dominic
+* Rebel
+* Quinn
 ### Day 3, Saltmarsh
 **Weather**: Gray! Overcast, steady wind.  Occasional light rain.
 
@@ -31,4 +37,5 @@
 ```
 ===
 Total
+100 each
 ```
