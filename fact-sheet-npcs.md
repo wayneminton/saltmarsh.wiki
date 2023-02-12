@@ -43,3 +43,5 @@
 * Agreed to stay with and help the party to determine what is going on
 * Speaks only Elvish and Aquan
 
+![PXL_20230212_152638980](https://user-images.githubusercontent.com/85586740/218322578-1e3ba037-226b-43ef-b0a3-ae660230052f.jpg)
+
