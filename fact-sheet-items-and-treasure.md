@@ -11,3 +11,8 @@
 * Magical whistle
 * Very loud when blown, can't be used in secret
 * Once per __session__, grants all allies an extra and immediate saving throw vs. mind altering affects; allies get advantage on this extra save
+
+## Sea Ghost (renamed to ??)
+* obtained from smugglers after defeating them
+* Saltmarsh town council offered to provide crew for a year if they help the council when called
+![PXL_20230212_152334099](https://user-images.githubusercontent.com/85586740/218322810-fb30d592-2c8f-4b7e-96de-ad07368cb12e.jpg)
