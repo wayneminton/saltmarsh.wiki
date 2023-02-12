@@ -36,3 +36,10 @@
 ## Elendir, Captain of the Watch
 * Captain of the Watch in Saltmarsh
 * Hired party to recover the stolen pig in Session 1
+
+## Oceanus, Sea Elf
+* Rescued from the smugglers aboard the Sea Ghost
+* From an underwater colony to the southeast of Saltmarsh and was investigating the comings and goings of the Sea Ghost when captured
+* Agreed to stay with and help the party to determine what is going on
+* Speaks only Elvish and Aquan
+
